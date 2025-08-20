@@ -1,0 +1,23 @@
+:root {
+  --grid-num: 16;
+}
+
+html, body {
+    height: 100%;
+}
+
+#container {
+  display: flex;
+  flex-wrap: wrap;
+  width: min(99vw, 99vh);
+  height: min(99vw, 99vh);
+  margin: auto;
+  border: 3px solid black;
+}
+
+.grid-square {
+  flex: 0 0 calc(100% / var(--grid-num));
+  height: calc(100% / var(--grid-num));
+  aspect-ratio: 1 / 1;  
+  box-sizing: border-box;
+}
